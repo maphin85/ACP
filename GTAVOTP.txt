@@ -1,2 +1,2 @@
-"TP1:Desitination: 173.90, -989.20, 30.09 , TargetPoint: 160.79, -984.28, 30.09 , Message: This teleport was made bacause we are able to pass throug the collision bug"
-"TP2:Desitination: 158.39, -973.04, 30.09 , TargetPoint: 159.54, -961.81, 30.09 , Message: Elevator Passed"
+"TP1:Desitination:104.62, -872.63, 137.95, TargetPoint: 122.65, -877.51, 31.12 , Message: Shooting Zone"
+"TP2:Desitination: 74.96, -819.04, 326.18, TargetPoint: -68.60, -800.17, 44.23 , Message: Sky Dive"

@@ -1,0 +1,2 @@
+"TP1:Desitination: 173.90, -989.20, 30.09 , TargetPoint: 160.79, -984.28, 30.09 , Message: This teleport was made bacause we are able to pass throug the collision bug"
+"TP2:Desitination: 158.39, -973.04, 30.09 , TargetPoint: 159.54, -961.81, 30.09 , Message: Elevator Passed"
